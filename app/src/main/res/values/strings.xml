@@ -179,4 +179,26 @@
     <string name="permission_location_rationale">Necesitamos tu ubicación para verificar que estés en el campus al hacer reservas</string>
     <string name="permission_camera_rationale">Necesitamos acceso a la cámara para tomar fotos de perfil</string>
     <string name="permission_storage_rationale">Necesitamos acceso al almacenamiento para guardar fotos</string>
+
+    <!-- Realtime Demo -->
+    <string-array name="message_priorities">
+        <item>Baja</item>
+        <item>Normal</item>
+        <item>Alta</item>
+    </string-array>
+
+    <string-array name="message_types">
+        <item>Información</item>
+        <item>Éxito</item>
+        <item>Advertencia</item>
+        <item>Error</item>
+    </string-array>
+
+    <string-array name="reservation_statuses">
+        <item>Pendiente</item>
+        <item>Confirmada</item>
+        <item>Lista</item>
+        <item>Completada</item>
+        <item>Cancelada</item>
+    </string-array>
 </resources>

@@ -94,6 +94,13 @@
             android:screenOrientation="portrait"
             android:parentActivityName=".HomeActivity" />
 
+        <!-- Realtime Demo Activity - Demostración de Realtime Database y Storage -->
+        <activity
+            android:name=".RealtimeDemoActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:parentActivityName=".HomeActivity" />
+
         <!-- Register Activity - Registro de nuevos usuarios -->
         <activity
             android:name=".RegisterActivity"

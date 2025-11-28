@@ -9,6 +9,12 @@
         app:showAsAction="never" />
 
     <item
+        android:id="@+id/action_realtime_demo"
+        android:icon="@android:drawable/ic_menu_upload"
+        android:title="🔥 Demo Tiempo Real"
+        app:showAsAction="never" />
+
+    <item
         android:id="@+id/action_settings"
         android:icon="@android:drawable/ic_menu_preferences"
         android:title="Ajustes"

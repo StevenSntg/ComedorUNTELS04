@@ -78,6 +78,9 @@ dependencies {
     // Firebase Authentication
     implementation(libs.firebase.auth.ktx)
 
+    // Firebase Realtime Database (Para sincronización en tiempo real)
+    implementation(libs.firebase.database.ktx)
+
     // Firebase Firestore
     implementation(libs.firebase.firestore.ktx)
 

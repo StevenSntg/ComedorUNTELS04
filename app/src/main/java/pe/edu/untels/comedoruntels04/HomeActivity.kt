@@ -52,6 +52,10 @@ class HomeActivity : AppCompatActivity() {
                 startActivity(Intent(this, DemoActivity::class.java))
                 true
             }
+            R.id.action_realtime_demo -> {
+                startActivity(Intent(this, RealtimeDemoActivity::class.java))
+                true
+            }
             R.id.action_settings -> {
                 startActivity(Intent(this, SettingsActivity::class.java))
                 true
