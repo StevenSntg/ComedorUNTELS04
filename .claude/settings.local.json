@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(del activity_settings.xml)",
+      "Bash(ren:*)",
+      "Bash(dir)",
+      "Bash(dir:*)",
+      "Bash(gradlew signingReport:*)",
+      "Bash(./gradlew signingReport:*)",
+      "Bash(findstr:*)",
+      "Bash(gradlew clean:*)",
+      "Bash(./gradlew clean:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

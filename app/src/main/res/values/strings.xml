@@ -1,0 +1,151 @@
+<resources>
+    <string name="app_name">Comedor UNTELS</string>
+
+    <!-- Login -->
+    <string name="login_title">Bienvenido</string>
+    <string name="login_subtitle">Ingresa a tu cuenta</string>
+    <string name="student_code">Código de estudiante</string>
+    <string name="student_code_hint">Ej: 2223110056</string>
+    <string name="password">Contraseña</string>
+    <string name="password_hint">Ingresa tu contraseña</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="login_error">Código o contraseña incorrectos</string>
+    <string name="login_error_empty">Por favor completa todos los campos</string>
+    <string name="login_error_invalid_code">Código de estudiante inválido</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_menu">Menú</string>
+    <string name="nav_reservations">Reservas</string>
+    <string name="nav_profile">Perfil</string>
+    <string name="nav_forum">Foro</string>
+
+    <!-- Menú -->
+    <string name="menu_today">Hoy</string>
+    <string name="menu_week">Semana</string>
+    <string name="breakfast">Desayuno</string>
+    <string name="lunch">Almuerzo</string>
+    <string name="dinner">Cena</string>
+    <string name="menu_title">Menú del Comedor</string>
+    <string name="available_from">Disponible de %1$s a %2$s</string>
+
+    <!-- Horarios -->
+    <string name="breakfast_time">7:00 - 8:00</string>
+    <string name="lunch_time">12:00 - 14:00</string>
+    <string name="dinner_time">17:30 - 18:30</string>
+
+    <!-- Reservas -->
+    <string name="my_reservations">Mis Reservas</string>
+    <string name="new_reservation">Nueva Reserva</string>
+    <string name="reservation_history">Historial</string>
+    <string name="active_reservations">Reservas Activas</string>
+    <string name="no_reservations">No tienes reservas activas</string>
+    <string name="reservation_confirmed">Reserva confirmada</string>
+    <string name="reservation_cancelled">Reserva cancelada</string>
+    <string name="cancel_reservation">Cancelar reserva</string>
+    <string name="confirm_cancel">¿Estás seguro de cancelar esta reserva?</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+    <string name="cancel">Cancelar</string>
+    <string name="confirm">Confirmar</string>
+
+    <!-- Nueva Reserva -->
+    <string name="select_meal_type">Selecciona el tipo de comida</string>
+    <string name="select_date">Selecciona la fecha</string>
+    <string name="available_slots">Cupos disponibles: %1$d/%2$d</string>
+    <string name="no_slots_available">No hay cupos disponibles</string>
+    <string name="slots_full">Cupos agotados</string>
+    <string name="reserve_button">Reservar</string>
+    <string name="reservation_success">¡Reserva realizada con éxito!</string>
+    <string name="reservation_error">Error al realizar la reserva</string>
+    <string name="remember_id">Recuerda llevar tu DNI o carné universitario</string>
+
+    <!-- Perfil -->
+    <string name="profile_title">Mi Perfil</string>
+    <string name="edit_profile">Editar Perfil</string>
+    <string name="student_info">Información del Estudiante</string>
+    <string name="name">Nombre</string>
+    <string name="email">Correo</string>
+    <string name="career">Carrera</string>
+    <string name="statistics">Estadísticas</string>
+    <string name="total_reservations">Total de reservas</string>
+    <string name="favorite_dishes">Platos favoritos</string>
+    <string name="settings">Configuración</string>
+    <string name="logout">Cerrar sesión</string>
+    <string name="edit_photo">Cambiar foto</string>
+
+    <!-- Foro -->
+    <string name="forum_title">Foro del Comedor</string>
+    <string name="new_post">Nueva publicación</string>
+    <string name="write_post">Escribe algo…</string>
+    <string name="post">Publicar</string>
+    <string name="no_posts">No hay publicaciones aún</string>
+    <string name="comment">Comentar</string>
+    <string name="like">Me gusta</string>
+
+    <!-- Días de la semana -->
+    <string name="monday">Lunes</string>
+    <string name="tuesday">Martes</string>
+    <string name="wednesday">Miércoles</string>
+    <string name="thursday">Jueves</string>
+    <string name="friday">Viernes</string>
+    <string name="saturday">Sábado</string>
+    <string name="sunday">Domingo</string>
+
+    <!-- Carreras UNTELS -->
+    <string name="systems_engineering">Ingeniería de Sistemas</string>
+    <string name="environmental_engineering">Ingeniería Ambiental</string>
+    <string name="business_administration">Administración de Empresas</string>
+    <string name="mechanical_engineering">Ingeniería Mecánica</string>
+    <string name="electronic_engineering">Ingeniería Electrónica</string>
+
+    <!-- Mensajes generales -->
+    <string name="loading">Cargando…</string>
+    <string name="error">Error</string>
+    <string name="retry">Reintentar</string>
+    <string name="save">Guardar</string>
+    <string name="delete">Eliminar</string>
+    <string name="edit">Editar</string>
+    <string name="search">Buscar</string>
+    <string name="filter">Filtrar</string>
+    <string name="close">Cerrar</string>
+
+    <!-- Firebase y Notificaciones -->
+    <string name="default_notification_channel_id">comedor_untels_notifications</string>
+    <string name="default_notification_channel_name">Notificaciones del Comedor</string>
+    <string name="firebase_sync">Sincronización en la nube</string>
+    <string name="firebase_sync_success">Datos sincronizados correctamente</string>
+    <string name="firebase_sync_error">Error al sincronizar datos</string>
+
+    <!-- Registro -->
+    <string name="register_title">Crear Cuenta</string>
+    <string name="register_subtitle">Regístrate para gestionar tus reservaciones</string>
+    <string name="register_button">Registrarse</string>
+    <string name="already_have_account">¿Ya tienes cuenta? Inicia sesión</string>
+    <string name="full_name">Nombre completo</string>
+    <string name="confirm_password">Confirmar contraseña</string>
+    <string name="passwords_dont_match">Las contraseñas no coinciden</string>
+    <string name="weak_password">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="email_already_in_use">Este email ya está registrado</string>
+    <string name="invalid_email">Email inválido</string>
+    <string name="register_success">Cuenta creada exitosamente</string>
+    <string name="register_error">Error al crear la cuenta</string>
+
+    <!-- Google Sign-In -->
+    <string name="google_sign_in">Iniciar sesión con Google</string>
+    <string name="google_sign_up">Registrarse con Google</string>
+    <string name="google_sign_in_error">Error al iniciar sesión con Google</string>
+    <string name="default_web_client_id">676258009796-0tn7n32pvp8qllkvfe1g0d95klnp3in5.apps.googleusercontent.com</string>
+
+    <!-- Verificación de email -->
+    <string name="email_not_verified">Email no verificado</string>
+    <string name="send_verification_email">Enviar email de verificación</string>
+    <string name="verification_email_sent">Email de verificación enviado</string>
+    <string name="verify_email_message">Por favor verifica tu email antes de continuar</string>
+
+    <!-- Recuperación de contraseña -->
+    <string name="reset_password">Restablecer contraseña</string>
+    <string name="reset_password_message">Ingresa tu email para recibir un enlace de restablecimiento</string>
+    <string name="reset_password_sent">Email de restablecimiento enviado</string>
+    <string name="reset_password_error">Error al enviar email de restablecimiento</string>
+</resources>
