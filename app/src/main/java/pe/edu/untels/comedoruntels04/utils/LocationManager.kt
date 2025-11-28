@@ -29,17 +29,26 @@ class LocationManager(private val context: Context) {
 
     companion object {
         // Coordenadas del campus UNTELS (Villa El Salvador)
-        private const val CAMPUS_LATITUDE = -12.214148
-        private const val CAMPUS_LONGITUDE = -76.932961
+        const val CAMPUS_LATITUDE = -12.214148
+        const val CAMPUS_LONGITUDE = -76.932961
 
-        // Radio del campus en metros (20 metros aprox)
-        private const val CAMPUS_RADIUS_METERS = 20.0
+        // Coordenadas del Comedor UNTELS (ajustar si es diferente)
+        const val COMEDOR_LATITUDE = -12.214148
+        const val COMEDOR_LONGITUDE = -76.932961
+
+        // Radio del campus en metros (500 metros para dar margen)
+        private const val CAMPUS_RADIUS_METERS = 500.0
+
+        // Radio del comedor en metros (100 metros para reservas)
+        const val COMEDOR_RADIUS_METERS = 100.0
 
         // Permisos de ubicación
         val LOCATION_PERMISSIONS = arrayOf(
             Manifest.permission.ACCESS_FINE_LOCATION,
             Manifest.permission.ACCESS_COARSE_LOCATION
         )
+
+        const val LOCATION_PERMISSION_REQUEST_CODE = 1001
     }
 
     /**
@@ -152,6 +161,43 @@ class LocationManager(private val context: Context) {
     }
 
     /**
+     * Verifica si el estudiante está cerca del comedor (dentro de 100m)
+     */
+    suspend fun isNearComedor(): Boolean {
+        return try {
+            val currentLocation = getCurrentLocation() ?: return false
+            val distance = calculateDistance(
+                currentLocation.latitude,
+                currentLocation.longitude,
+                COMEDOR_LATITUDE,
+                COMEDOR_LONGITUDE
+            )
+            return distance <= COMEDOR_RADIUS_METERS
+        } catch (e: Exception) {
+            e.printStackTrace()
+            false
+        }
+    }
+
+    /**
+     * Obtiene la distancia al comedor en metros
+     */
+    suspend fun getDistanceToComedor(): Double? {
+        return try {
+            val currentLocation = getCurrentLocation() ?: return null
+            calculateDistance(
+                currentLocation.latitude,
+                currentLocation.longitude,
+                COMEDOR_LATITUDE,
+                COMEDOR_LONGITUDE
+            )
+        } catch (e: Exception) {
+            e.printStackTrace()
+            null
+        }
+    }
+
+    /**
      * Obtiene un mensaje descriptivo de la distancia al campus
      */
     suspend fun getDistanceMessage(): String {
@@ -169,6 +215,17 @@ class LocationManager(private val context: Context) {
             }
         } catch (e: Exception) {
             "Error al obtener ubicación: ${e.message}"
+        }
+    }
+
+    /**
+     * Formatea la distancia para mostrar al usuario
+     */
+    fun formatDistance(distanceMeters: Double): String {
+        return if (distanceMeters < 1000) {
+            "${distanceMeters.toInt()} m"
+        } else {
+            String.format("%.1f km", distanceMeters / 1000)
         }
     }
 }

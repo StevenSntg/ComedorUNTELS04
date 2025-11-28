@@ -148,4 +148,35 @@
     <string name="reset_password_message">Ingresa tu email para recibir un enlace de restablecimiento</string>
     <string name="reset_password_sent">Email de restablecimiento enviado</string>
     <string name="reset_password_error">Error al enviar email de restablecimiento</string>
+
+    <!-- Google Maps -->
+    <string name="map_title">Ubicación del Comedor</string>
+    <string name="map_comedor_title">Comedor Universitario UNTELS</string>
+    <string name="map_comedor_address">Av. Bolívar s/n - Villa El Salvador</string>
+    <string name="map_my_location">Mi ubicación</string>
+    <string name="map_get_directions">Cómo llegar</string>
+    <string name="map_distance_to_comedor">Estás a %s del comedor</string>
+    <string name="map_in_comedor">✓ Estás en el comedor</string>
+    <string name="map_calculating_distance">Calculando distancia…</string>
+    <string name="map_location_error">No se pudo obtener tu ubicación</string>
+    <string name="map_permission_denied">Permisos de ubicación denegados</string>
+
+    <!-- Cloud Storage -->
+    <string name="storage_upload_photo">Subir foto</string>
+    <string name="storage_change_photo">Cambiar foto</string>
+    <string name="storage_uploading">Subiendo imagen…</string>
+    <string name="storage_upload_success">Imagen subida correctamente</string>
+    <string name="storage_upload_error">Error al subir imagen</string>
+    <string name="storage_delete_photo">Eliminar foto</string>
+    <string name="storage_deleting">Eliminando imagen…</string>
+    <string name="storage_delete_success">Imagen eliminada</string>
+    <string name="storage_delete_error">Error al eliminar imagen</string>
+    <string name="storage_select_from_gallery">Galería</string>
+    <string name="storage_take_photo">Cámara</string>
+    <string name="storage_choose_source">Selecciona una fuente</string>
+
+    <!-- Permisos -->
+    <string name="permission_location_rationale">Necesitamos tu ubicación para verificar que estés en el campus al hacer reservas</string>
+    <string name="permission_camera_rationale">Necesitamos acceso a la cámara para tomar fotos de perfil</string>
+    <string name="permission_storage_rationale">Necesitamos acceso al almacenamiento para guardar fotos</string>
 </resources>
